@@ -1,0 +1,9 @@
+# Teléfonos autorizados para Checofy
+# (no borres la línea de arriba: así la app sabe que leyó el archivo correcto)
+#
+# Un código por línea. Al lado puedes escribir de quién es, por ejemplo:
+#   K7F2-9QD4  // Mamá
+# Para quitarle el acceso a alguien, borra su línea.
+# Los cambios tardan unos 5 minutos en llegar a los teléfonos.
+
+4W2D-PFHP  // Pruebas Dev 2
